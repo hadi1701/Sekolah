@@ -1,0 +1,61 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #0a3679;
+}
+
+.navbar-brand {
+    font-weight: 600;
+    color: #fff !important;
+    letter-spacing: 1px;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* Hero section */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+        url('../img/wallpaper.jpg') center/cover no-repeat;
+    color: white;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 1.25rem;
+}
+
+/* Card program */
+.program-card {
+    transition: transform 0.3s;
+}
+
+.program-card:hover {
+    transform: scale(1.03);
+}
+
+@media print {
+    .navbar {
+        display: none;
+    }
+}
+
+/* Footer */
+footer {
+    background-color: #0a3679;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+}
